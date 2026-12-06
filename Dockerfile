@@ -206,7 +206,7 @@ ARG ENTIRE_CLI_SHA256=b32753f75e2b9deab57b501d790cec74878fca9df687acd3eded8e1248
 # renovate: datasource=github-releases depName=entireio/entire-graph
 ARG ENTIRE_GRAPH_VERSION=0.6.0
 # renovate: datasource=github-releases depName=entireio/entire-brain
-ARG ENTIRE_BRAIN_VERSION=0.5.1
+ARG ENTIRE_BRAIN_VERSION=0.6.0
 ENV ENTIRE_PLUGIN_DIR=/usr/local/share/entire
 RUN curl -fsSL -o /tmp/entire.tar.gz https://github.com/entireio/cli/releases/download/v${ENTIRE_CLI_VERSION}/entire_linux_amd64.tar.gz \
     && echo "${ENTIRE_CLI_SHA256}  /tmp/entire.tar.gz" | sha256sum -c - \
