@@ -20,7 +20,7 @@
 # (agents/entire-agent-hermes/go.mod → go 1.26.0). pinDigests (renovate.json)
 # maintient le digest. On ne copie QUE le binaire dans l'image finale — pas de
 # mise, pas de toolchain de build.
-FROM golang:1.26.0@sha256:fb612b7831d53a89cbc0aaa7855b69ad7b0caf603715860cf538df854d047b84 AS entire-agent-hermes-builder
+FROM golang:1.27.4@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5 AS entire-agent-hermes-builder
 
 # Commit pin de entireio/external-agents : seule ancre d'intégrité (pas d'asset
 # de release, pas de checksums.txt). Renovate le suit via git-refs (digest du
@@ -240,8 +240,8 @@ RUN test -x /usr/local/bin/entire-agent-hermes
 # pour `go build/test` depuis le pod (binaire nu inutilisable sans GOROOT).
 # Placé en dernier (couche la plus lourde) pour préserver le cache des autres.
 # renovate: datasource=golang-version depName=golang
-ARG GO_VERSION=1.27.4
-ARG GO_SHA256=7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840
+ARG GO_VERSION=1.27.5
+ARG GO_SHA256=174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91
 RUN curl -fsSL -o /tmp/go.tar.gz https://go.dev/dl/go${GO_VERSION}.linux-amd64.tar.gz \
     && echo "${GO_SHA256}  /tmp/go.tar.gz" | sha256sum -c - \
     && tar xz -C /usr/local -f /tmp/go.tar.gz \
