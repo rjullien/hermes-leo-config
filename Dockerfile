@@ -201,8 +201,8 @@ RUN curl -fsSL -o /tmp/platform-tools.zip https://dl.google.com/android/reposito
 # outils téléchargés en curl direct ci-dessus. --pin = versions figées (builds
 # reproductibles), bumpées par Renovate. Prérequis : git ≥ 2.36 (présent).
 # renovate: datasource=github-releases depName=entireio/cli
-ARG ENTIRE_CLI_VERSION=0.13.6
-ARG ENTIRE_CLI_SHA256=178013ed7df8e9784a12cef33b3f8927f1d79948ac566adc77b3cf177870863d
+ARG ENTIRE_CLI_VERSION=0.13.7
+ARG ENTIRE_CLI_SHA256=9c67a1e5e781c2d0fe08e7d0179127d02c328f2c35bca466f14e9a15c51de958
 # renovate: datasource=github-releases depName=entireio/entire-graph
 ARG ENTIRE_GRAPH_VERSION=0.6.0
 # renovate: datasource=github-releases depName=entireio/entire-brain
