@@ -20,7 +20,7 @@
 # (agents/entire-agent-hermes/go.mod → go 1.26.0). pinDigests (renovate.json)
 # maintient le digest. On ne copie QUE le binaire dans l'image finale — pas de
 # mise, pas de toolchain de build.
-FROM golang:1.27.4@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5 AS entire-agent-hermes-builder
+FROM golang:1.27.5@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb AS entire-agent-hermes-builder
 
 # Commit pin de entireio/external-agents : seule ancre d'intégrité (pas d'asset
 # de release, pas de checksums.txt). Renovate le suit via git-refs (digest du
