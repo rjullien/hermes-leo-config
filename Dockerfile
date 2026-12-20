@@ -157,8 +157,8 @@ RUN curl -fsSL -o /tmp/gws.tar.gz https://github.com/googleworkspace/cli/release
 
 # --- gh : GitHub CLI ---
 # renovate: datasource=github-releases depName=cli/cli
-ARG GH_VERSION=2.107.0
-ARG GH_SHA256=3ff57ee1d323cf8ccb836f8fa4e59b9490aec0ebf596478e90f2ddd796bbb270
+ARG GH_VERSION=2.108.0
+ARG GH_SHA256=09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e
 RUN curl -fsSL -o /tmp/gh.tar.gz https://github.com/cli/cli/releases/download/v${GH_VERSION}/gh_${GH_VERSION}_linux_amd64.tar.gz \
     && echo "${GH_SHA256}  /tmp/gh.tar.gz" | sha256sum -c - \
     && tar xz -C /tmp -f /tmp/gh.tar.gz \
